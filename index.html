@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProAzure Software Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo"><span>PRO</span><span class="highlight">AZURE</span></div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#" class="active">About</a>
+      <a href="#">Services</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>
+        Welcome to ProAzure <br />
+        Software Solutions Pvt. Ltd. <br />
+        Pune
+      </h1>
+      <p>Innovation to Societal</p>
+      <button class="get-started">Get Started</button>
+    </div>
+    <div class="hero-image">
+      <img src="illustration.png" alt="Tech Illustration" />
+    </div>
+  </section>
+
+  <!-- Our Story Section -->
+<section class="our-story">
+  <div class="story-container">
+    <!-- Left: Text -->
+    <div class="story-text">
+      <h2 class="story-title">OUR STORY</h2>
+      <p class="story-description">
+        ProAzure Software Solutions Pvt.Ltd. skilled Software development and Service Company established in Pune. The Prime IT services required have dedicated to explore a society with technical Innovations. We principally consider distinctive IT services together with custom website design and development services and Features.
+      </p>
+
+      <ul class="story-points">
+        <li>Customer Requirement Satisfaction</li>
+        <li>eCommerce Ready</li>
+        <li>Easy to Implement</li>
+        <li>Human and Cost Minimization</li>
+        <li>Simple and Clean Code</li>
+      </ul>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="story-image">
+      <img src="about-us.png" alt="About Us Image" />
+    </div>
+  </div>
+</section>
+
+<!-- Why Us Section -->
+<section class="why-us">
+  <div class="why-container">
+    
+    <!-- Left: Text & Accordion -->
+    <div class="why-left">
+      <h2 class="why-title">
+        Why Us <strong>We have Optimal solution for Customer Requirements</strong>
+      </h2>
+      <p class="why-subtitle">
+        We Make The Exact Plan For Right Pathway. Helping the Innovation services with exact utilization. We're Quality of Business Service.
+      </p>
+
+      <div class="accordion">
+        <div class="accordion-item active">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span id = "name"><strong>01</strong> Planning</span>
+            <span class="arrow">&#9650;</span>
+          </div>
+          <div class="accordion-body">
+            Planning for the quality assurance requirements and identification of the risks associated with the project is also done in the planning stage. The outcome of the technical feasibility study is to define the various technical approaches that can be followed to implement the project successfully with minimum risks. In Project development initial phase is the planning.
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span><strong>02</strong> Design</span>
+            <span class="arrow">&#9660;</span>
+          </div>
+          <div class="accordion-body">
+            In this phase, wireframes and UI/UX designs are created. It helps the team visualize the solution before development and ensures alignment with the client's expectations.
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span><strong>03</strong> Implement</span>
+            <span class="arrow">&#9660;</span>
+          </div>
+          <div class="accordion-body">
+            The implementation phase includes actual development and deployment. The team writes clean, scalable code and integrates features as per the plan and design.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="why-right">
+      <img src="why-us.png" alt="Why Us Image" />
+    </div>
+
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="services">
+  <div class="services-container">
+    <h2 class="services-title">SERVICES</h2>
+    <p class="services-subtitle">
+      We offer lot of services of Software development. Its Soliciate to our Valueable Customer to just try with our service, We assure that its great experience of Development.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="web-icon.png" alt="Web Applications" />
+        <h3>Web Applications</h3>
+        <p>
+          Web application development works with frameworks. We are involving such applications, which are developed specifically for a particular platform or device and installed on that device. Static and Dynamic Website Development.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <img src="rpa-icon.png" alt="RPA Services" />
+        <h3>RPA Services</h3>
+        <p>
+          RPA is changing the corporate landscape by implementing machine learning modules that emulate human behavior. RPA service providers help you develop these modules that drastically increase productivity and decrease costs.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <img src="seo-icon.png" alt="SEO" />
+        <h3>SEO</h3>
+        <p>
+          Increasing website traffic and visibility. SEO is essential for new businesses to grow their digital presence and history.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <img src="sap-icon.png" alt="SAP Services" />
+        <h3>SAP Services</h3>
+        <p>
+          SAP consulting, staffing, and support in India and abroad. We are growing fast and making a mark in the SAP services market.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quote Section -->
+<section class="quote-section">
+  <div class="quote-content">
+    <div class="quote-text">
+      <h2>Swami Vivekanand Said</h2>
+      <p>"Take Risk in Your Life, You Win Then You Lead, If You Can Lose Then You Can Guide."</p>
+    </div>
+    <div class="quote-button">
+      <a href="#contact" class="contact-btn">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- Subscribe Section -->
+<section class="subscribe-section">
+  <h2>Join Ours</h2>
+  <p>It's Our Duty to Make a Quality Service so We waiting for You</p>
+  <form class="subscribe-form">
+    <input type="email" placeholder="Enter your email" required>
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3><span class="pro">PRO</span><span class="azure">AZURE</span></h3>
+      <p><strong>Corporate Office</strong></p>
+      <p>Office No: 306, Gera’s Imperium Alpha, Near EON IT Park, Kharadi, Pune 411014</p>
+      <p><strong>Email:</strong> hr@proazuresoft.com</p>
+    </div>
+    
+    <div class="footer-column">
+      <h4>Useful Links</h4>
+      <ul>
+        <li><a href="#">› Home</a></li>
+        <li><a href="#">› About us</a></li>
+        <li><a href="#">› Services</a></li>
+        <li><a href="#">› Products</a></li>
+        <li><a href="#">› Contact</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-column">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="#">› Web Design</a></li>
+        <li><a href="#">› Mobile Applications</a></li>
+        <li><a href="#">› RPA Service</a></li>
+        <li><a href="#">› SAP Development</a></li>
+        <li><a href="#">› Educational</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- Copyright Bar -->
+<div class="copyright-bar">
+  <div class="copyright-left">
+    Copyright © 2025 - <a href="#">Privacy</a>
+  </div>
+  <div class="copyright-right">
+    Designed by ProAzure Software Solutions Pvt. Ltd.
+  </div>
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
